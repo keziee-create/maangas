@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Class Schedule</title>
+    <style>
+        :root {
+            --bg-light: #b8ef57;
+            --bg-mid: #43c417;
+            --bg-dark: #1f8f09;
+            --table-green: #2c9a13;
+            --table-green-dark: #1f7a0c;
+            --table-soft: #e9f7df;
+            --line: rgba(18, 80, 10, 0.45);
+            --title: #fff6b3;
+            --text: #18340f;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Georgia, "Times New Roman", serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top left, rgba(244, 255, 165, 0.65), transparent 32%),
+                linear-gradient(135deg, var(--bg-light), var(--bg-mid) 55%, var(--bg-dark));
+        }
+
+        .page-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px 28px;
+            background: linear-gradient(180deg, #1d870a, #166a07);
+            border-bottom: 3px solid rgba(255, 246, 179, 0.25);
+            box-shadow: 0 8px 18px rgba(12, 65, 5, 0.28);
+        }
+
+        .logo {
+            width: 64px;
+            height: 64px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background-image: url('logo.jpg');
+            background-repeat: no-repeat;
+            background-size: 65px 65px;
+            box-shadow: 0 8px 14px rgba(0, 0, 0, 0.18);
+        }
+
+        .header-text h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: var(--title);
+            text-align: left;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .header-text p {
+            margin: 6px 0 0;
+            text-align: left;
+            color: rgba(255, 255, 255, 0.92);
+        }
+
+        .content {
+            width: min(940px, calc(100% - 32px));
+            margin: 28px auto 32px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.92);
+            box-shadow: 0 20px 45px rgba(17, 78, 8, 0.18);
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 14px 16px;
+            text-align: left;
+        }
+
+        .table-title {
+            background: linear-gradient(135deg, var(--table-green-dark), var(--table-green));
+            color: var(--white);
+            font-size: 1.2rem;
+            text-align: center;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .column-headings th {
+            background: #d7f1c7;
+            color: #1c5d0f;
+        }
+
+        tbody tr:nth-child(odd) {
+            background: #f8fff3;
+        }
+
+        tbody tr:nth-child(even) {
+            background: var(--table-soft);
+        }
+
+        .reminders {
+            margin-top: 24px;
+            padding: 20px 24px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 14px;
+        }
+
+        .reminders h2 {
+            margin: 0 0 12px;
+            color: #FFDE21;
+            font-size: 1.25rem;
+
+        }
+
+        .reminders ul {
+            margin: 0;
+            padding-left: 22px;
+            color: var(--white);
+        }
+
+        .reminders li {
+            margin-bottom: 10px;
+        }
+        
+        .p2{
+                text-align: center;
+                color: white;
+            }
+
+        @media (max-width: 600px) {
+            .page-header {
+                padding: 16px 18px;
+                gap: 12px;
+            }
+
+            .logo {
+                width: 54px;
+                height: 54px;
+                background-size: 1135px 637px;
+                background-position: -15px -8px;
+            }
+
+            .header-text h1 {
+                font-size: 1.3rem;
+            }
+
+            .content {
+                width: calc(100% - 24px);
+                margin: 20px auto 24px;
+            }
+
+            th,
+            td {
+                padding: 12px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <div class="logo" aria-hidden="true"></div>
+        <div class="header-text">
+            <h1>RITMAN COLLEGES INSTITUTE</h1>
+            <p>Weekly class schedule and reminders</p>
+        </div>
+    </header>
+
+    <main class="content">
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="3" class="table-title">Weekly Schedule</th>
+                </tr>
+                <tr class="column-headings">
+                    <th>Day</th>
+                    <th>Subject</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>Contemporary World</td>
+                    <td>8:30 AM - 10:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Practical Data Science</td>
+                    <td>10:00 AM - 11:30 AM</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>WEB Development</td>
+                    <td>12:30 PM - 3:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>Embedded System</td>
+                    <td>3:00 PM - 4:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>Physics</td>
+                    <td>6:00 PM - 8:30 PM</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <section class="reminders">
+            <h2>Class Reminders</h2>
+            <ul>
+                <li>Bring all required notebooks and pens every day.</li>
+                <li>Review your lesson notes before each class starts.</li>
+                <li>Submit homework on or before the due date.</li>
+                <li>Always be ready for quizzes.</li>
+                <li>Arrive at least 10 minutes early for morning classes.</li>
+            </ul>
+        </section>
+    </main>
+        <p class="p2">Created by Ezekquiel Banquerigo</p>
+</body>
+</html>
+
